@@ -92,7 +92,7 @@
     "7-day weather forecast": "7-Tage-Wettervorhersage",
     ":hours h ago": "vor :hours Std.",
     ":min min ago": "vor :min Min.",
-    ":state, last data :ago": ":state, last data :ago",
+    ":state, last data :ago": ":state, letzte Daten :ago",
     "?": "?",
     "? This will download and validate but not deploy.": "? Diese Aktion wird herunterladen und validieren, aber nicht bereitstellen.",
     "A MAC address looks like AA:BB:CC:DD:EE:FF. Use Find my stations to fill it in.": "Eine MAC-Adresse sieht aus wie AA:BB:CC:DD:EE:FF. Verwende Finde meine Stationen um sie zu hinterlegen.",
